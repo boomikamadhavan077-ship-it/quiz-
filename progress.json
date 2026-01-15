@@ -1,0 +1,122 @@
+{
+  "admin": {
+    "Full Stack Development": {
+      "Frontend": {
+        "completed": true,
+        "score": 0,
+        "rewards": 0
+      },
+      "Backend": {
+        "completed": true,
+        "score": 0,
+        "rewards": 0
+      }
+    }
+  },
+  "boomi": {
+    "Python": {
+      "Basics": {
+        "completed": true,
+        "score": 2,
+        "rewards": 20
+      },
+      "OOP": {
+        "completed": true,
+        "score": 1,
+        "rewards": 10
+      }
+    },
+    "badges": [
+      "Expert"
+    ],
+    "certificates": [
+      {
+        "subject": "Python",
+        "file": "certificates\\boomi_Python_20251212_122017.pdf",
+        "id": "3DAAC82A",
+        "date": "2025-12-12"
+      },
+      {
+        "subject": "C",
+        "file": "certificates\\boomi_C_20251212_122123.pdf",
+        "id": "CA4499FE",
+        "date": "2025-12-12"
+      }
+    ],
+    "C": {
+      "Basics": {
+        "completed": true,
+        "score": 1,
+        "rewards": 10
+      }
+    }
+  },
+  "madhavan1": {
+    "Python": {
+      "Basics": {
+        "completed": true,
+        "score": 2,
+        "rewards": 20
+      },
+      "OOP": {
+        "completed": true,
+        "score": 1,
+        "rewards": 10
+      }
+    },
+    "badges": [
+      "Expert"
+    ],
+    "certificates": [
+      {
+        "subject": "Python",
+        "file": "certificates\\madhavan1_Python_20251221_104848.pdf",
+        "id": "AB766B88",
+        "date": "2025-12-21"
+      }
+    ]
+  },
+  "BOOMIKA  M": {
+    "Python": {
+      "Basics": {
+        "completed": true,
+        "score": 2,
+        "rewards": 20
+      },
+      "OOP": {
+        "completed": true,
+        "score": 1,
+        "rewards": 10
+      }
+    },
+    "badges": [
+      "Expert"
+    ],
+    "certificates": [
+      {
+        "subject": "Python",
+        "file": "certificates\\BOOMIKA  M_Python_20251222_090913.pdf",
+        "id": "A40CF89C",
+        "date": "2025-12-22"
+      }
+    ]
+  },
+  "hema1": {},
+  "boomi5": {},
+  "rathika": {
+    "Python": {
+      "Basics": {
+        "completed": true,
+        "quiz_score": 1
+      }
+    }
+  },
+  "BOOMIKA M": {
+    "Python": {
+      "Basics": {
+        "completed": true,
+        "quiz_score": 2
+      }
+    }
+  }
+}

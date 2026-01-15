@@ -1,0 +1,113 @@
+{
+  "Python": {
+    "chapters": {
+      "Basics": {
+        "lesson": "Python Basics \u2014 variables, types, I/O, control flow.",
+        "quiz": [
+          {
+            "question": "Which keyword defines a function?",
+            "options": [
+              "func",
+              "def",
+              "function",
+              "lambda"
+            ],
+            "answer": "def",
+            "explanation": "Use 'def' to declare functions."
+          },
+          {
+            "question": "Immutable type?",
+            "options": [
+              "List",
+              "Tuple",
+              "Dict",
+              "Set"
+            ],
+            "answer": "Tuple",
+            "explanation": "Tuples are immutable."
+          }
+        ]
+      },
+      "OOP": {
+        "lesson": "OOP in Python \u2014 classes, objects, inheritance.",
+        "quiz": [
+          {
+            "question": "Keyword to create class?",
+            "options": [
+              "class",
+              "cls",
+              "object",
+              "create"
+            ],
+            "answer": "class",
+            "explanation": "Use 'class' to define classes."
+          }
+        ]
+      }
+    }
+  },
+  "C": {
+    "chapters": {
+      "Basics": {
+        "lesson": "C basics: stdio, types.",
+        "quiz": [
+          {
+            "question": "Header for printf?",
+            "options": [
+              "stdio.h",
+              "string.h",
+              "math.h",
+              "stdlib.h"
+            ],
+            "answer": "stdio.h",
+            "explanation": "printf declared in stdio.h."
+          }
+        ]
+      }
+    }
+  },
+  "C++": {
+    "chapters": {
+      "Basics": {
+        "lesson": "C++ basics \u2014 OOP overview.",
+        "quiz": []
+      }
+    }
+  },
+  "Java": {
+    "chapters": {
+      "Basics": {
+        "lesson": "Java basics \u2014 JVM & OOP.",
+        "quiz": []
+      }
+    }
+  },
+  "Full Stack Development": {
+    "chapters": {
+      "Frontend": {
+        "lesson": "HTML/CSS/JS basics",
+        "quiz": []
+      },
+      "Backend": {
+        "lesson": "APIs & DB basics",
+        "quiz": []
+      }
+    }
+  },
+  "UI/UX": {
+    "chapters": {
+      "Principles": {
+        "lesson": "Design fundamentals: color, typography, layout",
+        "quiz": []
+      }
+    }
+  },
+  "Power BI": {
+    "chapters": {
+      "Intro": {
+        "lesson": "Power BI basics: import & visuals",
+        "quiz": []
+      }
+    }
+  }
+}
